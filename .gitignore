@@ -1,0 +1,31 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# IDEs and editors
+.vs/
+.vscode/
+**/.vscode/
+.idea/
+*.user
+*.suo
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
